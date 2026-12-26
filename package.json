@@ -1,7 +1,8 @@
 {
   "name": "@backant-app/chat-sdk",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Headless, framework-agnostic, tree-branching & resumable-stream AI chat SDK for Backant applications.",
+  "homepage": "https://backant.app/docs/sdks.html#chat-sdk",
   "license": "MIT",
   "repository": {
     "type": "git",
